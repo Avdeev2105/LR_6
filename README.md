@@ -109,15 +109,15 @@ c — количество оставшихся секунд.
         
     return 0;
     
- }
+    }
 
- void p_d() {
+    void p_d() {
 
     printf(" Треугольник — фигура, состоящая из трёх точек вершин, не лежащих на одной прямой, которые соединены тремя сторонами.\n");
     
-}
+    }
 
-int g_side() {
+    int g_side() {
 
     int side;
     
@@ -129,9 +129,9 @@ int g_side() {
     
     return side;
     
-}
+    }
 
-char g_sy() {
+    char g_sy() {
 
     char sy;
     
@@ -143,9 +143,9 @@ char g_sy() {
     
     return sy;
     
-}
+    }
 
-int main() {
+    int main() {
 
     setlocale(LC_ALL, "RUS");
     
@@ -242,6 +242,6 @@ int main() {
     
     return 0;
     
-}
+    }
 
 
